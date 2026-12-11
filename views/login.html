@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College AI - Admin Login</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <aside class="app-sidebar">
+        <div>
+            <div class="brand-section">
+                <span class="brand-name">College RAG AI</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="/" style="text-decoration:none; color:inherit;"><button id="navChatBtn">User Chat</button></a></li>
+                <li class="nav-item active"><a href="/login" style="text-decoration:none; color:inherit;"><button id="navAdminBtn">Admin Login</button></a></li>
+            </ul>
+        </div>
+    </aside>
+
+    <main class="app-main">
+        <section class="view-container active">
+            <header class="view-header">
+                <h1 class="view-title">Admin Authentication</h1>
+            </header>
+
+            <div class="auth-container">
+                <div class="auth-tabs">
+                    <button id="tabLogin" class="auth-tab active">Login</button>
+                    <button id="tabRegister" class="auth-tab">Register</button>
+                </div>
+                
+                <div id="authStatus" class="status-msg"></div>
+
+                <form id="authForm" class="auth-form">
+                    <div class="form-group">
+                        <label>Username</label>
+                        <input type="text" id="username" class="form-input" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Password</label>
+                        <input type="password" id="password" class="form-input" required>
+                    </div>
+                    <div class="form-group" id="globalPasswordGroup" style="display: none;">
+                        <label>Global Secret Code</label>
+                        <input type="password" id="globalPassword" class="form-input">
+                    </div>
+                    <button type="submit" id="authSubmitBtn" class="submit-btn">Login</button>
+                </form>
+            </div>
+        </section>
+    </main>
+    <script src="/js/auth.js"></script>
+</body>
+</html>

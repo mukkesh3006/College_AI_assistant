@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College AI - Chat</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <aside class="app-sidebar">
+        <div>
+            <div class="brand-section">
+                <span class="brand-name">College RAG AI</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item active"><a href="/" style="text-decoration:none; color:inherit;"><button id="navChatBtn">User Chat</button></a></li>
+                <li class="nav-item"><a href="/login" style="text-decoration:none; color:inherit;"><button id="navAdminBtn">Admin Login</button></a></li>
+            </ul>
+        </div>
+    </aside>
+
+    <main class="app-main">
+        <section class="view-container active">
+            <header class="view-header">
+                <h1 class="view-title">RAG Knowledge Assistant</h1>
+            </header>
+            
+            <div class="chat-window">
+                <div id="chatBox" class="chat-messages">
+                    <div class="message-row ai">
+                        <div class="message-bubble">Hello! Ask me questions about the uploaded college documents.</div>
+                    </div>
+                </div>
+                <div class="chat-input-bar">
+                    <input type="text" id="chatInput" placeholder="Enter your question here..." class="chat-input-field" autocomplete="off">
+                    <button onclick="sendMessage()" class="chat-send-btn">Send</button>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="/js/chat.js"></script>
+</body>
+</html>

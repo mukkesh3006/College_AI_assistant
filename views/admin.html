@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College AI - Dashboard</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <aside class="app-sidebar">
+        <div>
+            <div class="brand-section">
+                <span class="brand-name">College RAG AI</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="/" style="text-decoration:none; color:inherit;"><button id="navChatBtn">User Chat</button></a></li>
+                <li class="nav-item active"><a href="/admin" style="text-decoration:none; color:inherit;"><button id="navAdminBtn">Dashboard</button></a></li>
+            </ul>
+        </div>
+        <div class="sidebar-footer" style="display: flex; flex-direction: column; width: 100%;">
+            <button id="logoutBtn" class="logout-btn" style="display: flex; justify-content: center; width: 100%;">Logout</button>
+            <button id="deleteAccountBtn" class="delete-account-btn">Delete Account</button>
+        </div>
+    </aside>
+
+    <main class="app-main">
+        <section class="view-container active">
+            <header class="view-header">
+                <h1 class="view-title">Admin Dashboard</h1>
+            </header>
+
+            <div class="admin-grid">
+                <div class="admin-card">
+                    <h2 class="card-title">Ingest Document</h2>
+                    <form id="uploadForm" style="display: flex; flex-direction: column;">
+                        <input type="file" id="documentInput" accept=".pdf,.docx,.txt,.md" style="display: none;" multiple>
+                        <div id="uploadZone" class="upload-zone">
+                            <span class="upload-text">Click to browse (.pdf, .docx, .txt, .md)</span>
+                        </div>
+                        <div id="fileSelectedBox" class="file-selected-box">
+                            <span id="selectedFileName" class="doc-name"></span>
+                        </div>
+                        <div id="uploadProgressContainer" class="upload-progress-container" style="display: none; margin-top: 16px; flex-direction: column; gap: 8px;"></div>
+                        <button type="submit" id="processBtn" class="process-btn">Upload</button>
+                    </form>
+                    <div id="uploadStatus" class="status-msg" style="margin-top: 16px;"></div>
+                </div>
+
+                <div class="admin-card">
+                    <h2 class="card-title">Manage Database</h2>
+                    <div id="docListContainer" class="doc-list-container"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="/js/admin.js"></script>
+</body>
+</html>
