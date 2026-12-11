@@ -315,6 +315,3 @@ This helps the assistant provide document-grounded responses and explain when re
 - Add feedback-based answer evaluation.
 - Deploy the application using cloud infrastructure.
 
-## License
-
-This project was developed for educational and academic purposes.
